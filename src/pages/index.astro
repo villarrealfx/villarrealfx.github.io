@@ -1,0 +1,184 @@
+---
+import { Image } from "astro:assets";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CoverArt from "../components/CoverArt.astro";
+import Icon from "../components/Icon.astro";
+import SectionHeader from "../components/SectionHeader.astro";
+import WorkCard from "../components/WorkCard.astro";
+import authorPhoto from "../assets/author.jpg";
+import { site } from "../data/site";
+import { getActivities } from "../utils/activities";
+
+const activities = await getActivities();
+---
+
+<BaseLayout>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <p class="hero__eyebrow">
+          {site.institution.acronym} · {site.institution.program}
+        </p>
+        <h1 class="hero__title" id="hero-title">{site.shortTitle}</h1>
+        <p class="hero__subtitle">{site.course.name}</p>
+        <p class="hero__lead">
+          Tres actividades de laboratorio, su evidencia y una reflexión
+          individual sobre lo que aprendí. Este portafolio es el registro de ese
+          proceso.
+        </p>
+        <p class="hero__author">
+          <span>{site.author.name}</span>
+          <span aria-hidden="true">/</span>
+          <span>{site.author.role}</span>
+          <span aria-hidden="true">/</span>
+          <span>Período {site.course.period}</span>
+        </p>
+        <div class="hero__actions">
+          <a class="button button--light" href="/trabajos/">
+            Explorar trabajos
+            <Icon name="arrow-right" size={18} />
+          </a>
+          <a class="button button--ghost-light" href="/autor/">
+            Conocer al autor
+          </a>
+        </div>
+        <dl class="hero__stats" aria-label="Datos del portafolio">
+          <div>
+            <dt>Actividades</dt>
+            <dd>{String(activities.length).padStart(2, "0")}</dd>
+          </div>
+          <div>
+            <dt>Reflexiones</dt>
+            <dd>{String(activities.length).padStart(2, "0")}</dd>
+          </div>
+          <div>
+            <dt>Período</dt>
+            <dd>{site.course.period}</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="hero__art">
+        <CoverArt />
+      </div>
+    </div>
+  </section>
+
+  <section class="statement" aria-labelledby="statement-title">
+    <div class="container statement__inner">
+      <p class="statement__quote">«{site.claim}.»</p>
+      <div class="statement__copy">
+        <p class="eyebrow">Sobre este archivo</p>
+        <h2 id="statement-title" class="statement__title">
+          Un registro de cómo se aprende arquitectura.
+        </h2>
+        <p>
+          Este portafolio reúne las tres actividades de laboratorio de {site.course.name}. Cada ficha presenta su objetivo, el desarrollo, la
+          evidencia y una reflexión individual.
+        </p>
+        <p>
+          El archivo está pensado para consultarse con calma: las fichas están
+          numeradas y cada una indica su fecha de creación y su lugar en el
+          recorrido del semestre.
+        </p>
+        <a class="text-link" href="/trabajos/">
+          Ver el índice de trabajos
+          <Icon name="arrow-right" size={17} />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="trabajos-title">
+    <div class="container">
+      <SectionHeader
+        id="trabajos-title"
+        eyebrow="01 / Archivo"
+        title="Trabajos académicos"
+        description="Tres fichas, tres formas de mirar el computador: su futuro, su procesador y las herramientas con las que se estudia y mantiene."
+        linkLabel="Ver el índice completo"
+        linkHref="/trabajos/"
+      />
+
+      {
+        activities.length > 0 ? (
+          <div class="work-grid">
+            {activities.slice(0, 3).map((activity) => (
+              <WorkCard activity={activity} />
+            ))}
+          </div>
+        ) : (
+          <div class="empty-state">
+            <p class="eyebrow">Archivo en preparación</p>
+            <p>Las fichas de las actividades se publicarán cuando estén listas.</p>
+          </div>
+        )
+      }
+    </div>
+  </section>
+
+  <section class="section section--bone" aria-labelledby="autor-preview-title">
+    <div class="container author-preview">
+      <div class="author-preview__photo">
+        <Image
+          src={authorPhoto}
+          alt={site.author.photoAlt}
+          widths={[240, 320, 420]}
+          sizes="(max-width: 760px) 70vw, 320px"
+          loading="eager"
+        />
+        <span class="author-preview__tab">Autor / 01</span>
+      </div>
+      <div class="author-preview__copy">
+        <p class="eyebrow">02 / Autor</p>
+        <h2 id="autor-preview-title">{site.author.name}</h2>
+        <p class="author-preview__role">
+          {site.author.role} · {site.author.affiliation}
+        </p>
+        <p>
+          Científico de Datos con formación en Python, SQL, Big Data y Power BI.
+          Me interesa encontrar patrones en los datos y convertir hallazgos en
+          decisiones útiles. En paralelo a mi formación profesional, curso {site.course.name} en la {site.institution.acronym}.
+        </p>
+        <ul class="tag-list" aria-label="Especialidades">
+          <li>Python</li>
+          <li>SQL</li>
+          <li>Power BI</li>
+          <li>Docker</li>
+        </ul>
+        <a class="text-link" href="/autor/">
+          Conocer al autor
+          <Icon name="arrow-right" size={17} />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-band" aria-labelledby="contacto-title">
+    <div class="container contact-band__inner">
+      <div>
+        <p class="eyebrow">03 / Contacto</p>
+        <h2 id="contacto-title">Hablemos.</h2>
+        <p>
+          ¿Preguntas sobre el portafolio o sobre alguna actividad? Escríbeme o
+          conéctate conmigo.
+        </p>
+      </div>
+      <div class="contact-band__actions">
+        <a class="button" href={`mailto:${site.author.email}`}>
+          <Icon name="mail" size={18} />
+          Escribirme
+        </a>
+        <a
+          class="button button--outline"
+          href={site.author.linkedin}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+          <Icon name="arrow-up-right" size={17} />
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

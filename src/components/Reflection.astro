@@ -1,0 +1,39 @@
+---
+interface Props {
+  reflection: {
+    learned: string;
+    challenge: string;
+    contribution: string;
+  };
+}
+
+const { reflection } = Astro.props;
+---
+
+<section class="reflection" id="reflexion" aria-labelledby="reflexion-titulo">
+  <div class="reflection__head">
+    <p class="eyebrow">Reflexión de aprendizaje individual</p>
+    <h2 id="reflexion-titulo">Qué me dejó esta actividad</h2>
+    <p class="reflection__note">
+      Este bloque recoge mi experiencia personal con la actividad. Es una
+      reflexión individual y forma parte de la evaluación del portafolio.
+    </p>
+  </div>
+  <div class="reflection__grid">
+    <article class="reflection__item">
+      <span class="reflection__number" aria-hidden="true">01</span>
+      <h3>Qué aprendí</h3>
+      <p>{reflection.learned}</p>
+    </article>
+    <article class="reflection__item">
+      <span class="reflection__number" aria-hidden="true">02</span>
+      <h3>Qué reto superé</h3>
+      <p>{reflection.challenge}</p>
+    </article>
+    <article class="reflection__item">
+      <span class="reflection__number" aria-hidden="true">03</span>
+      <h3>Aporte a mi formación</h3>
+      <p>{reflection.contribution}</p>
+    </article>
+  </div>
+</section>

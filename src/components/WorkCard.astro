@@ -1,0 +1,47 @@
+---
+import type { Activity } from "../utils/activities";
+import { formatShortDate } from "../utils/date";
+import Icon from "./Icon.astro";
+import WorkCover from "./WorkCover.astro";
+import { site } from "../data/site";
+
+interface Props {
+  activity: Activity;
+}
+
+const { activity } = Astro.props;
+const { data, id } = activity;
+const titleId = `actividad-${id}-titulo`;
+---
+
+<article class="work-card" aria-labelledby={titleId}>
+  <span class="work-card__tab">Actividad {String(data.order).padStart(2, "0")}</span>
+  <div class="work-card__cover">
+    <WorkCover
+      order={data.order}
+      courseCode={site.course.code}
+      type={data.type}
+      period={site.course.period}
+    />
+  </div>
+  <div class="work-card__body">
+    <p class="work-card__meta">
+      <span>{formatShortDate(data.date)}</span>
+      <span aria-hidden="true">·</span>
+      <span>{data.type}</span>
+    </p>
+    <h3 class="work-card__title" id={titleId}>
+      <a href={`/trabajos/${id}/`}>{data.title}</a>
+    </h3>
+    <p class="work-card__summary">{data.summary}</p>
+    <div class="work-card__footer">
+      <ul class="tag-list" aria-label="Etiquetas">
+        {data.tags.map((tag) => <li>{tag}</li>)}
+      </ul>
+      <a class="work-card__link" href={`/trabajos/${id}/`}>
+        Leer ficha
+        <Icon name="arrow-right" size={17} />
+      </a>
+    </div>
+  </div>
+</article>

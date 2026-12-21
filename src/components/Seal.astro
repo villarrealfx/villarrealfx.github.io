@@ -1,0 +1,13 @@
+---
+import { site } from "../data/site";
+---
+
+<div
+  class="seal"
+  role="img"
+  aria-label={`${site.institution.acronym}, ${site.course.name}, período ${site.course.period}`}
+>
+  <span class="seal__institution">{site.institution.acronym}</span>
+  <span class="seal__course">{site.course.name}</span>
+  <span class="seal__period">PERÍODO {site.course.period}</span>
+</div>

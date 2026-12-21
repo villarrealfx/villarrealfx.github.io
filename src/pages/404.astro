@@ -1,0 +1,31 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Icon from "../components/Icon.astro";
+---
+
+<BaseLayout
+  title="Página no encontrada"
+  description="La página solicitada no existe en el Portafolio Digital de Arquitectura del Computador."
+  noindex
+>
+  <section class="error-page">
+    <div class="container error-page__inner">
+      <p class="eyebrow">Error 404 / Archivo</p>
+      <p class="error-page__code" aria-hidden="true">404</p>
+      <h1>Esta ficha no está en el archivo.</h1>
+      <p>
+        La dirección que buscas no corresponde a ninguna actividad publicada.
+        Puedes volver al inicio o consultar el índice de trabajos.
+      </p>
+      <div class="error-page__actions">
+        <a class="button button--light" href="/">
+          Volver al inicio
+          <Icon name="arrow-right" size={18} />
+        </a>
+        <a class="button button--ghost-light" href="/trabajos/">
+          Ver trabajos
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

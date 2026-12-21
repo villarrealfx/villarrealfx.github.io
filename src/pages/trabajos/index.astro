@@ -1,0 +1,68 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import WorkCard from "../../components/WorkCard.astro";
+import { site } from "../../data/site";
+import { getActivities } from "../../utils/activities";
+
+const activities = await getActivities();
+---
+
+<BaseLayout
+  title="Trabajos académicos"
+  description={`Índice de las tres actividades de laboratorio del Portafolio Digital de ${site.course.name}: desarrollo, evidencia y reflexión individual.`}
+>
+  <section class="page-hero" aria-labelledby="trabajos-title">
+    <div class="container page-hero__inner">
+      <div class="page-hero__copy">
+        <p class="page-hero__eyebrow">Archivo / 01</p>
+        <h1 id="trabajos-title">Trabajos académicos</h1>
+        <p class="page-hero__lead">
+          Tres actividades de laboratorio documentadas como evidencia del
+          proceso de aprendizaje. Cada ficha reúne su objetivo, su desarrollo,
+          sus evidencias y mi reflexión individual.
+        </p>
+      </div>
+      <div class="page-hero__count" aria-hidden="true">
+        {String(activities.length).padStart(2, "0")}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="listado-title">
+    <div class="container">
+      <div class="list-head">
+        <div>
+          <p class="eyebrow">Listado</p>
+          <h2 class="list-head__title" id="listado-title">
+            Tres fichas para seguir el recorrido
+          </h2>
+        </div>
+        <p class="list-head__note">
+          {activities.length} actividad{activities.length === 1 ? "" : "es"} ·
+          Período {site.course.period}
+        </p>
+      </div>
+
+      {
+        activities.length > 0 ? (
+          <div class="work-grid">
+            {activities.map((activity) => (
+              <WorkCard activity={activity} />
+            ))}
+          </div>
+        ) : (
+          <div class="empty-state">
+            <p class="eyebrow">Archivo en preparación</p>
+            <p>Las fichas de las actividades se publicarán cuando estén listas.</p>
+          </div>
+        )
+      }
+
+      <p class="archive-note">
+        Cada actividad se publica como una ficha independiente. El índice y la
+        portada se actualizan cuando se incorpora una nueva ficha, sin modificar
+        el diseño del archivo.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

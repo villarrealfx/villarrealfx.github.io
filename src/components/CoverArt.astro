@@ -1,0 +1,239 @@
+<svg
+  class="cover-art"
+  viewBox="0 0 760 840"
+  role="img"
+  aria-labelledby="cover-art-title cover-art-desc"
+>
+  <title id="cover-art-title">Portada editorial de Arquitectura del Computador</title>
+  <desc id="cover-art-desc">
+    Ilustración editorial de una ficha técnica con un diagrama de la arquitectura de un computador:
+    unidad central de proceso, memoria, entrada y salida, y buses de datos, direcciones y control.
+  </desc>
+
+  <defs>
+    <pattern id="cover-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#0B1F33" fill-opacity="0.16" />
+    </pattern>
+    <filter id="cover-shadow" x="-20%" y="-20%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.38" />
+    </filter>
+  </defs>
+
+  <!-- Retícula y marcas de taller -->
+  <g fill="none" stroke="#F2EEE4" stroke-opacity="0.09">
+    <path d="M0 80H760M0 160H760M0 240H760M0 320H760M0 400H760M0 480H760M0 560H760M0 640H760M0 720H760M0 800H760" />
+    <path d="M80 0V840M160 0V840M240 0V840M320 0V840M400 0V840M480 0V840M560 0V840M640 0V840M720 0V840" />
+  </g>
+
+  <g stroke="#F2EEE4" stroke-opacity="0.28" stroke-width="1">
+    <path d="M40 70V790" />
+    <path d="M34 94H46M34 134H42M34 174H46M34 214H42M34 254H46M34 294H42M34 334H46M34 374H42M34 414H46M34 454H42M34 494H46M34 534H42M34 574H46M34 614H42M34 654H46M34 694H42M34 734H46M34 774H42" />
+  </g>
+
+  <!-- Diagramas de fondo -->
+  <circle cx="600" cy="150" r="168" fill="none" stroke="#5EEAD4" stroke-opacity="0.38" stroke-width="2" />
+  <circle cx="600" cy="150" r="106" fill="none" stroke="#F4A987" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="2 9" />
+  <rect x="520" y="74" width="196" height="196" transform="rotate(12 618 172)" fill="none" stroke="#5EEAD4" stroke-opacity="0.22" stroke-width="1.5" />
+  <circle cx="614" cy="702" r="154" fill="#A84B25" />
+
+  <!-- Etiquetas flotantes -->
+  <g fill="#F2EEE4" font-family="'JetBrains Mono Variable', ui-monospace, monospace" font-size="11" letter-spacing="1.4">
+    <text x="64" y="52">ARCHIVO / 2026-2</text>
+    <text x="600" y="54" text-anchor="end">UNETI · AC</text>
+    <text x="64" y="826">FICHA 01 · REFLEXIÓN INDIVIDUAL</text>
+  </g>
+
+  <!-- Pestaña de la ficha -->
+  <g transform="rotate(-2.4 360 440)">
+    <g filter="url(#cover-shadow)">
+      <rect x="132" y="36" width="236" height="58" rx="4" fill="#0B1F33" />
+    </g>
+    <text
+      x="152"
+      y="70"
+      fill="#F2EEE4"
+      font-family="'JetBrains Mono Variable', ui-monospace, monospace"
+      font-size="11"
+      letter-spacing="1.6"
+    >
+      FICHA 01 · 2026-2
+    </text>
+  </g>
+
+  <!-- Tarjeta principal -->
+  <g transform="rotate(-2.4 360 440)">
+    <g filter="url(#cover-shadow)">
+      <rect x="92" y="76" width="560" height="704" rx="6" fill="#F2EEE4" />
+    </g>
+    <rect x="92" y="76" width="560" height="704" rx="6" fill="url(#cover-dots)" />
+    <rect x="92" y="76" width="560" height="704" rx="6" fill="none" stroke="#0B1F33" stroke-width="1" />
+
+    <text
+      x="128"
+      y="122"
+      fill="#0B1F33"
+      fill-opacity="0.64"
+      font-family="'JetBrains Mono Variable', ui-monospace, monospace"
+      font-size="11"
+      letter-spacing="1.8"
+    >
+      PORTAFOLIO DIGITAL
+    </text>
+    <text
+      x="128"
+      y="170"
+      fill="#0B1F33"
+      font-family="'Newsreader Variable', Georgia, serif"
+      font-size="45"
+      letter-spacing="-1.2"
+    >
+      Arquitectura
+    </text>
+    <text
+      x="128"
+      y="215"
+      fill="#0B1F33"
+      font-family="'Newsreader Variable', Georgia, serif"
+      font-size="45"
+      letter-spacing="-1.2"
+    >
+      del Computador
+    </text>
+    <text
+      x="128"
+      y="241"
+      fill="#52606B"
+      font-family="'JetBrains Mono Variable', ui-monospace, monospace"
+      font-size="10.5"
+      letter-spacing="1.4"
+    >
+      UNETI · INGENIERÍA EN INFORMÁTICA · 2026-2
+    </text>
+    <text
+      x="614"
+      y="134"
+      text-anchor="end"
+      fill="#A84B25"
+      font-family="'Newsreader Variable', Georgia, serif"
+      font-size="54"
+      letter-spacing="-1.5"
+    >
+      01
+    </text>
+    <path d="M128 256H616" fill="none" stroke="#0B1F33" stroke-opacity="0.28" stroke-width="1" />
+
+    <!-- Diagrama: CPU -->
+    <g fill="none" stroke="#0B1F33" stroke-width="1.2">
+      <rect x="128" y="286" width="224" height="158" rx="2" fill="#FFFDF8" />
+      <rect x="142" y="322" width="88" height="48" rx="1" fill="#F7F4EC" />
+      <rect x="242" y="322" width="98" height="48" rx="1" fill="#F7F4EC" />
+      <rect x="142" y="382" width="198" height="44" rx="1" fill="#F7F4EC" />
+      <path d="M128 298H352M128 432H352" stroke-opacity="0.18" />
+    </g>
+    <g fill="#0B1F33" font-family="'JetBrains Mono Variable', ui-monospace, monospace">
+      <text x="142" y="311" font-size="12" letter-spacing="1.4">CPU</text>
+      <text x="186" y="351" font-size="12" text-anchor="middle">UC</text>
+      <text x="291" y="351" font-size="12" text-anchor="middle">ALU</text>
+      <text x="241" y="409" font-size="11" text-anchor="middle" letter-spacing="1.2">REGISTROS</text>
+    </g>
+
+    <!-- Diagrama: memoria -->
+    <g fill="none" stroke="#0B1F33" stroke-width="1.2">
+      <rect x="386" y="286" width="230" height="158" rx="2" fill="#FFFDF8" />
+      <rect x="400" y="322" width="202" height="30" fill="#F7F4EC" />
+      <rect x="400" y="360" width="202" height="30" fill="#F7F4EC" />
+      <rect x="400" y="398" width="202" height="30" fill="#F7F4EC" />
+      <path d="M468 322V432M536 322V432" stroke-opacity="0.25" />
+    </g>
+    <g fill="#0B1F33" font-family="'JetBrains Mono Variable', ui-monospace, monospace">
+      <text x="400" y="311" font-size="12" letter-spacing="1.4">MEMORIA</text>
+      <text x="412" y="342" font-size="10" letter-spacing="1">BANCO 0</text>
+      <text x="412" y="380" font-size="10" letter-spacing="1">BANCO 1</text>
+      <text x="412" y="418" font-size="10" letter-spacing="1">BANCO 2</text>
+      <text x="602" y="432" font-size="9" text-anchor="end">RAM</text>
+    </g>
+
+    <!-- Buses -->
+    <g fill="none" stroke="#0B1F33" stroke-width="1.1">
+      <path d="M240 444V480M500 444V480M380 504V538" />
+      <path d="M128 480H616M128 490H616M128 500H616" />
+    </g>
+    <g fill="#0B1F33" font-family="'JetBrains Mono Variable', ui-monospace, monospace" font-size="9.5" letter-spacing="1">
+      <text x="128" y="470">BUS DEL SISTEMA</text>
+      <text x="616" y="470" text-anchor="end">DATOS · DIRECCIONES · CONTROL</text>
+    </g>
+    <g fill="#0F766E">
+      <circle cx="138" cy="480" r="2.5" />
+      <circle cx="138" cy="490" r="2.5" />
+      <circle cx="138" cy="500" r="2.5" />
+    </g>
+
+    <!-- Diagrama: entrada y salida -->
+    <rect x="250" y="538" width="260" height="78" rx="2" fill="#FFFDF8" stroke="#0B1F33" stroke-width="1.2" />
+    <g fill="#0B1F33" font-family="'JetBrains Mono Variable', ui-monospace, monospace">
+      <text x="264" y="563" font-size="12" letter-spacing="1.4">ENTRADA / SALIDA</text>
+      <text x="264" y="592" font-size="11" letter-spacing="1">E/S</text>
+    </g>
+    <path d="M470 563H494M482 551V575" fill="none" stroke="#A84B25" stroke-width="1.4" />
+
+    <!-- Pie de la ficha -->
+    <path d="M128 628H616" fill="none" stroke="#0B1F33" stroke-opacity="0.28" stroke-width="1" />
+    <g fill="#0B1F33" font-family="'JetBrains Mono Variable', ui-monospace, monospace" font-size="10" letter-spacing="1.2">
+      <text x="128" y="654">3 ACTIVIDADES</text>
+      <text x="128" y="676">REFLEXIÓN INDIVIDUAL</text>
+      <text x="128" y="698">EVIDENCIA DE APRENDIZAJE</text>
+    </g>
+    <text
+      x="128"
+      y="736"
+      fill="#0B1F33"
+      font-family="'Newsreader Variable', Georgia, serif"
+      font-size="23"
+      letter-spacing="-0.4"
+    >
+      Carlos Villarreal
+    </text>
+
+    <!-- Sello -->
+    <g transform="rotate(-6 512 660)">
+      <rect x="418" y="622" width="190" height="76" rx="2" fill="none" stroke="#A84B25" stroke-width="1.5" />
+      <text
+        x="436"
+        y="652"
+        fill="#A84B25"
+        font-family="'Newsreader Variable', Georgia, serif"
+        font-size="21"
+        letter-spacing="1"
+      >
+        UNETI
+      </text>
+      <text
+        x="436"
+        y="671"
+        fill="#A84B25"
+        font-family="'JetBrains Mono Variable', ui-monospace, monospace"
+        font-size="8.5"
+        letter-spacing="1"
+      >
+        ARQUITECTURA DEL COMPUTADOR
+      </text>
+      <text
+        x="436"
+        y="687"
+        fill="#A84B25"
+        font-family="'JetBrains Mono Variable', ui-monospace, monospace"
+        font-size="9"
+        letter-spacing="1.2"
+      >
+        PERÍODO 2026-2
+      </text>
+    </g>
+  </g>
+
+  <!-- Índice flotante -->
+  <g transform="rotate(5 70 762)">
+    <rect x="24" y="730" width="94" height="58" rx="3" fill="#F4A987" />
+    <text x="41" y="755" fill="#0B1F33" font-family="'JetBrains Mono Variable', ui-monospace, monospace" font-size="9" letter-spacing="1">REGISTRO</text>
+    <text x="41" y="778" fill="#0B1F33" font-family="'Newsreader Variable', Georgia, serif" font-size="25">2026-2</text>
+  </g>
+</svg>

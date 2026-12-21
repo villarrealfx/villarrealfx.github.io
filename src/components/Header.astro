@@ -1,0 +1,29 @@
+---
+import { site } from "../data/site";
+
+const pathname = Astro.url.pathname;
+const isActive = (href: string) =>
+  href === "/" ? pathname === "/" : pathname.startsWith(href);
+---
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="/" aria-label={`Inicio del portafolio de ${site.author.name}`}>
+      <span class="brand__name">{site.author.name}</span>
+      <span class="brand__sub">Portafolio Digital</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Navegación principal">
+      {
+        site.nav.map((item) => (
+          <a
+            href={item.href}
+            aria-current={isActive(item.href) ? "page" : undefined}
+          >
+            {item.label}
+          </a>
+        ))
+      }
+    </nav>
+  </div>
+</header>

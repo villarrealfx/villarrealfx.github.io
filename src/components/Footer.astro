@@ -1,0 +1,75 @@
+---
+import { site } from "../data/site";
+import { formatDate } from "../utils/date";
+import Icon from "./Icon.astro";
+import Seal from "./Seal.astro";
+
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer" id="contacto">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="footer-brand" href="/">{site.author.name}</a>
+        <p class="site-footer__claim">{site.claim}.</p>
+        <p class="site-footer__about">
+          Portafolio académico individual de la unidad curricular {site.course.name}. Cada actividad reúne su desarrollo, su evidencia y
+          una reflexión de aprendizaje.
+        </p>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Navegación del pie de página">
+        <p class="footer-heading">Archivo</p>
+        <ul>
+          {
+            site.nav.map((item) => (
+              <li>
+                <a href={item.href}>{item.label}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+
+      <div class="site-footer__connect">
+        <p class="footer-heading">Conectemos</p>
+        <ul class="footer-socials">
+          {
+            site.socials.map((social) => {
+              const isExternal = social.url.startsWith("http");
+              return (
+                <li>
+                  <a
+                    href={social.url}
+                    target={isExternal ? "_blank" : undefined}
+                    rel={isExternal ? "noopener noreferrer" : undefined}
+                    aria-label={`${social.label} de ${site.author.name}`}
+                  >
+                    <Icon name={social.icon} size={18} />
+                    <span>{social.label}</span>
+                  </a>
+                </li>
+              );
+            })
+          }
+        </ul>
+      </div>
+
+      <div class="site-footer__seal">
+        <Seal />
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>© {year} {site.author.name}. Todos los derechos reservados.</p>
+      <p class="footer-updated">
+        Última actualización: {formatDate(site.lastUpdated)}
+      </p>
+      <p class="footer-credits">
+        Tipografías: Newsreader, Inter y JetBrains Mono · Iconos: Lucide y
+        Simple Icons
+      </p>
+    </div>
+  </div>
+</footer>

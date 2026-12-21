@@ -1,0 +1,28 @@
+---
+interface Props {
+  order: number;
+  courseCode: string;
+  type: string;
+  period: string;
+}
+
+const { order, courseCode, type, period } = Astro.props;
+const number = String(order).padStart(2, "0");
+---
+
+<div class="work-cover" aria-hidden="true">
+  <div class="work-cover__grid"></div>
+  <div class="work-cover__ring"></div>
+  <div class="work-cover__top">
+    <span>{courseCode}</span>
+    <span>{period}</span>
+  </div>
+  <div class="work-cover__center">
+    <span class="work-cover__label">FICHA</span>
+    <span class="work-cover__number">{number}</span>
+  </div>
+  <div class="work-cover__bottom">
+    <span>{type}</span>
+    <span class="work-cover__stamp">CV</span>
+  </div>
+</div>

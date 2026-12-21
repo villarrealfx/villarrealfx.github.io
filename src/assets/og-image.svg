@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#F2EEE4" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="#07131F" />
+  <rect width="1200" height="630" fill="url(#grid)" />
+  <circle cx="1080" cy="80" r="230" fill="none" stroke="#5EEAD4" stroke-opacity="0.32" stroke-width="2" />
+  <circle cx="1150" cy="610" r="290" fill="#A84B25" />
+
+  <g transform="rotate(-3 930 320)">
+    <rect x="780" y="105" width="330" height="430" rx="5" fill="#F2EEE4" />
+    <rect x="810" y="72" width="170" height="44" rx="3" fill="#0B1F33" />
+    <text
+      x="826"
+      y="99"
+      fill="#F2EEE4"
+      font-family="'DejaVu Sans Mono', monospace"
+      font-size="12"
+      letter-spacing="1.6"
+    >
+      FICHA 03 · 2026-2
+    </text>
+    <text
+      x="820"
+      y="200"
+      fill="#0B1F33"
+      font-family="Georgia, 'Times New Roman', serif"
+      font-size="86"
+      letter-spacing="-3"
+    >
+      03
+    </text>
+    <text
+      x="820"
+      y="245"
+      fill="#52606B"
+      font-family="'DejaVu Sans Mono', monospace"
+      font-size="13"
+      letter-spacing="1.4"
+    >
+      ACTIVIDADES
+    </text>
+    <path d="M820 275H1060" stroke="#0B1F33" stroke-opacity="0.25" />
+    <text
+      x="820"
+      y="330"
+      fill="#0B1F33"
+      font-family="Georgia, 'Times New Roman', serif"
+      font-size="35"
+    >
+      Arquitectura
+    </text>
+    <text
+      x="820"
+      y="370"
+      fill="#0B1F33"
+      font-family="Georgia, 'Times New Roman', serif"
+      font-size="35"
+    >
+      del Computador
+    </text>
+    <text
+      x="820"
+      y="420"
+      fill="#52606B"
+      font-family="'DejaVu Sans Mono', monospace"
+      font-size="12"
+      letter-spacing="1.3"
+    >
+      REFLEXIÓN INDIVIDUAL
+    </text>
+    <text
+      x="820"
+      y="447"
+      fill="#52606B"
+      font-family="'DejaVu Sans Mono', monospace"
+      font-size="12"
+      letter-spacing="1.3"
+    >
+      UNETI · 2026-2
+    </text>
+    <rect x="820" y="480" width="230" height="1" fill="#0B1F33" opacity="0.25" />
+    <text
+      x="820"
+      y="512"
+      fill="#0B1F33"
+      font-family="Georgia, 'Times New Roman', serif"
+      font-size="23"
+    >
+      Carlos Villarreal
+    </text>
+  </g>
+
+  <g fill="#F2EEE4">
+    <text
+      x="80"
+      y="112"
+      fill="#A7B6C4"
+      font-family="'DejaVu Sans Mono', monospace"
+      font-size="14"
+      letter-spacing="2"
+    >
+      UNETI · PORTAFOLIO DIGITAL
+    </text>
+    <text
+      x="80"
+      y="225"
+      font-family="Georgia, 'Times New Roman', serif"
+      font-size="96"
+      letter-spacing="-4"
+    >
+      Portafolio
+    </text>
+    <text
+      x="80"
+      y="315"
+      font-family="Georgia, 'Times New Roman', serif"
+      font-size="96"
+      letter-spacing="-4"
+    >
+      Digital
+    </text>
+    <text
+      x="84"
+      y="380"
+      fill="#F4A987"
+      font-family="Georgia, 'Times New Roman', serif"
+      font-size="37"
+      font-style="italic"
+    >
+      Arquitectura del Computador
+    </text>
+    <text
+      x="84"
+      y="454"
+      font-family="Georgia, 'Times New Roman', serif"
+      font-size="29"
+    >
+      Carlos Villarreal
+    </text>
+    <text
+      x="84"
+      y="495"
+      fill="#A7B6C4"
+      font-family="'DejaVu Sans Mono', monospace"
+      font-size="13"
+      letter-spacing="1.4"
+    >
+      TRES ACTIVIDADES · REFLEXIÓN INDIVIDUAL · 2026-2
+    </text>
+  </g>
+</svg>

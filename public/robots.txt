@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://villarrealfx.github.io/sitemap-index.xml
