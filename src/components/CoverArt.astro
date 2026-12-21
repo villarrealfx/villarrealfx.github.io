@@ -1,3 +1,11 @@
+---
+interface Props {
+  activityCount?: number;
+}
+
+const { activityCount = 3 } = Astro.props;
+---
+
 <svg
   class="cover-art"
   viewBox="0 0 760 840"
@@ -179,7 +187,7 @@
     <!-- Pie de la ficha -->
     <path d="M128 628H616" fill="none" stroke="#0B1F33" stroke-opacity="0.28" stroke-width="1" />
     <g fill="#0B1F33" font-family="'JetBrains Mono Variable', ui-monospace, monospace" font-size="10" letter-spacing="1.2">
-      <text x="128" y="654">3 ACTIVIDADES</text>
+      <text x="128" y="654">{activityCount} ACTIVIDADES</text>
       <text x="128" y="676">REFLEXIÓN INDIVIDUAL</text>
       <text x="128" y="698">EVIDENCIA DE APRENDIZAJE</text>
     </g>

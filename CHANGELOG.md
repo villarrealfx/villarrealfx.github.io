@@ -1,0 +1,37 @@
+# Registro de cambios
+
+Este archivo resume los cambios relevantes del Portafolio Digital. El historial
+detallado, con fechas y autores, está en los commits de Git y en GitHub.
+
+## [No publicado] — 2026-12-21
+
+### Añadido
+
+- Base del proyecto en Astro y flujo de despliegue a GitHub Pages.
+- Sistema visual «Archivo vivo»: paleta, tipografías, componentes, portada y
+  navegación.
+- Página de inicio con portada ilustrada, presentación y enlaces.
+- Página del autor con formación, cursos, proyectos, competencias, enlaces y
+  fotografía.
+- Índice de trabajos, ficha dinámica, página 404 y pie global.
+- Tres fichas de actividad con estructura de ensayo, estudio comparativo y
+  tablas de herramientas.
+- Imagen social, favicon, sitemap, `robots.txt` y flujo de GitHub Actions.
+- Plan, requisitos, glosario, trazabilidad, handoff y manual de identidad en
+  `_docs/`.
+
+### Cambiado
+
+- Se incorporó la formación técnica anterior (IUTET) y la fotografía profesional
+  en 4:5.
+- Las fechas de las actividades se registrarán como fecha de publicación.
+- La portada muestra las tres fichas más recientes; el índice muestra todas.
+- La portada y el contador de actividades se adaptan automáticamente al número
+  de fichas publicadas.
+- El pie muestra la fecha más reciente entre el sitio y las actividades.
+
+### Pendiente
+
+- Recibir y publicar el contenido definitivo de las tres actividades.
+- Crear y activar el repositorio `villarrealfx.github.io`.
+- Publicar y verificar la URL final.

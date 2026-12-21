@@ -2,7 +2,7 @@ export const site = {
   title: "Portafolio Digital — Arquitectura del Computador",
   shortTitle: "Portafolio Digital",
   description:
-    "Portafolio académico de Carlos Villarreal para la unidad curricular Arquitectura del Computador de la UNETI: tres actividades de laboratorio, su evidencia y una reflexión individual por actividad.",
+    "Portafolio académico de Carlos Villarreal para la unidad curricular Arquitectura del Computador de la UNETI: actividades de laboratorio, su evidencia y una reflexión individual por actividad.",
   claim: "Evidencia de cómo aprendo",
   lastUpdated: "2026-12-21",
   author: {
@@ -25,7 +25,7 @@ export const site = {
     code: "AC-2026-2",
     period: "2026-2",
     description:
-      "Tres actividades de laboratorio documentadas como evidencia del proceso de aprendizaje.",
+      "Actividades de laboratorio documentadas como evidencia del proceso de aprendizaje.",
   },
   socials: [
     {

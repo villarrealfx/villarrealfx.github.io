@@ -1,10 +1,20 @@
 ---
+import { getCollection } from "astro:content";
 import { site } from "../data/site";
 import { formatDate } from "../utils/date";
 import Icon from "./Icon.astro";
 import Seal from "./Seal.astro";
 
 const year = new Date().getFullYear();
+const activities = await getCollection("actividades", ({ data }) => !data.draft);
+const siteDate = new Date(`${site.lastUpdated}T12:00:00Z`);
+const activityDates = activities
+  .map((activity) => activity.data.updated ?? activity.data.date)
+  .filter((date): date is Date => Boolean(date));
+const lastUpdated = activityDates.reduce(
+  (latest, date) => (date > latest ? date : latest),
+  siteDate,
+);
 ---
 
 <footer class="site-footer" id="contacto">
@@ -64,7 +74,7 @@ const year = new Date().getFullYear();
     <div class="site-footer__bottom">
       <p>© {year} {site.author.name}. Todos los derechos reservados.</p>
       <p class="footer-updated">
-        Última actualización: {formatDate(site.lastUpdated)}
+        Última actualización: {formatDate(lastUpdated)}
       </p>
       <p class="footer-credits">
         Tipografías: Newsreader, Inter y JetBrains Mono · Iconos: Lucide y

@@ -22,7 +22,7 @@ const activities = await getActivities();
         <h1 class="hero__title" id="hero-title">{site.shortTitle}</h1>
         <p class="hero__subtitle">{site.course.name}</p>
         <p class="hero__lead">
-          Tres actividades de laboratorio, su evidencia y una reflexión
+          Las actividades de laboratorio, su evidencia y una reflexión
           individual sobre lo que aprendí. Este portafolio es el registro de ese
           proceso.
         </p>
@@ -59,7 +59,7 @@ const activities = await getActivities();
       </div>
 
       <div class="hero__art">
-        <CoverArt />
+        <CoverArt activityCount={activities.length} />
       </div>
     </div>
   </section>
@@ -73,7 +73,7 @@ const activities = await getActivities();
           Un registro de cómo se aprende arquitectura.
         </h2>
         <p>
-          Este portafolio reúne las tres actividades de laboratorio de {site.course.name}. Cada ficha presenta su objetivo, el desarrollo, la
+          Este portafolio reúne las actividades de laboratorio de {site.course.name}. Cada ficha presenta su objetivo, el desarrollo, la
           evidencia y una reflexión individual.
         </p>
         <p>
@@ -95,7 +95,7 @@ const activities = await getActivities();
         id="trabajos-title"
         eyebrow="01 / Archivo"
         title="Trabajos académicos"
-        description="Tres fichas, tres formas de mirar el computador: su futuro, su procesador y las herramientas con las que se estudia y mantiene."
+        description="Una muestra del archivo: desarrollo, evidencia y reflexión de cada actividad."
         linkLabel="Ver el índice completo"
         linkHref="/trabajos/"
       />
@@ -103,7 +103,7 @@ const activities = await getActivities();
       {
         activities.length > 0 ? (
           <div class="work-grid">
-            {activities.slice(0, 3).map((activity) => (
+            {activities.slice(-3).map((activity) => (
               <WorkCard activity={activity} />
             ))}
           </div>
