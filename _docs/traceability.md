@@ -7,7 +7,7 @@
 | RF-003 | Trabajos: índice y tres fichas | Implementar colección de actividades | Las tres rutas responden | 🔨 Con contenido provisional |
 | RF-004 | Footer global en BaseLayout | Componente de pie | Revisar todas las rutas | ✅ Hecho |
 | RF-005 | Portada con illustration de CPU/buses | Crear CoverArt | Revisión visual | ✅ Hecho |
-| RF-006 | Autor con fotografía profesional | Integrar retrato | Revisión visual | ✅ Hecho con foto pública |
+| RF-006 | Autor con fotografía profesional | Integrar retrato | Revisión visual | ✅ Hecho |
 | RF-007 | Campo de fecha en ficha y portada | Conectar fechas | Verificar fecha visible | 🔨 Pendiente de fechas reales |
 | RF-008 | Componente Reflection | Implementar bloque de reflexión | Verificar tres ejes | 🔨 Pendiente de reflexiones |
 | RF-009 | Deploy a GitHub Pages | Crear repositorio y publicar | URL responde | 🔴 Pendiente de repositorio |

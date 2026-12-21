@@ -110,9 +110,10 @@ color nunca es la única señal de estado.
 - **Sello:** registro institucional y de período, en una sola tinta.
 - **Anotaciones:** reglas y etiquetas pequeñas en Terracota.
 - **Cubiertas:** fondo Noche, retícula, número de ficha en Newsreader y sello.
-- **Fotografía del autor:** retrato profesional, cuadrado, sin filtros que
-  oculten el rostro. La imagen usada es la del perfil público de GitHub; se
-  recomienda reemplazarla por una versión de mayor resolución.
+- **Fotografía del autor:** retrato profesional con recorte 4:5 y sin filtros
+  que oculten el rostro. La imagen actual es la versión profesional
+  proporcionada por el autor, con un grano editorial muy sutil; se conserva la
+  del perfil público de GitHub como respaldo.
 - **Ilustración de portada:** diagrama editorial de CPU, memoria, entrada/salida
   y buses, dibujado con la paleta. No se usan imágenes de stock de «hackers».
 - **Iconografía:** Lucide y marcas monocromáticas de redes sociales.

@@ -85,10 +85,10 @@ El sitio queda en <https://villarrealfx.github.io/>.
 ## Datos del autor
 
 El bloque «Autor» parte del perfil profesional público de Carlos Villarreal
-(GitHub, LinkedIn y el README de su perfil). La fotografía usada es la de su
-perfil público de GitHub; si se dispone de una versión de mayor resolución,
-reemplaza `src/assets/author.jpg` y actualiza el texto alternativo en
-`src/data/site.ts`.
+(GitHub, LinkedIn y el README de su perfil). La fotografía actual es la versión
+profesional proporcionada por el autor, adaptada a 4:5; se conserva
+`src/assets/author-github.jpg` como respaldo. Si se cambia la foto, actualiza
+`src/assets/author.jpg` y el texto alternativo en `src/data/site.ts`.
 
 ## Pendientes de contenido
 
@@ -96,7 +96,7 @@ reemplaza `src/assets/author.jpg` y actualiza el texto alternativo en
 - [ ] Validar la formación y los cursos con sus fechas.
 - [ ] Reemplazar las tres fichas provisionales por el contenido definitivo.
 - [ ] Confirmar que las tres actividades corresponden al laboratorio en curso.
-- [ ] Revisar la foto de autor en alta resolución.
+- [ ] Confirmar la institución del Técnico Superior.
 
 ## Manual de identidad
 

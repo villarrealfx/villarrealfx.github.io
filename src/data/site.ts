@@ -13,7 +13,7 @@ export const site = {
     github: "https://github.com/villarrealfx",
     linkedin: "https://www.linkedin.com/in/carlos-villarreal-paredes/",
     photoAlt:
-      "Retrato profesional de Carlos Villarreal con camisa blanca y corbata roja, sonriendo con los brazos cruzados.",
+      "Retrato profesional de Carlos Villarreal con traje oscuro, camisa blanca y corbata roja, sonriendo con los brazos cruzados en una oficina.",
   },
   institution: {
     name: "Universidad Nacional Experimental de las Telecomunicaciones e Informática",
@@ -58,6 +58,13 @@ export const site = {
       status: "Formación intensiva",
       description:
         "Programa teórico-práctico de más de 700 horas, orientado a análisis, modelado y gestión de datos.",
+    },
+    {
+      title: "Técnico Superior en Mantenimiento, Mención Equipos Eléctricos",
+      institution: "Institución por confirmar",
+      status: "Finalizada",
+      description:
+        "Formación técnica finalizada hace aproximadamente 35 años; una base de mantenimiento y equipos eléctricos.",
     },
   ],
   courses: [

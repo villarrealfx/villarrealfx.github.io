@@ -20,11 +20,13 @@ social, el favicon y el flujo de despliegue a GitHub Pages.
 - D-007: la portada usa una ilustración técnica propia.
 - D-008: la página del autor parte del perfil público de Carlos Villarreal.
 - D-009: el repositorio será `villarrealfx.github.io`.
+- D-010: se incorpora la formación técnica anterior y una fotografía
+  profesional nueva, adaptada a 4:5 con grano editorial sutil.
 
 ## Pendientes
 
 1. Validar nombre completo, formación y datos institucionales.
-2. Confirmar la foto del autor y conseguir una versión de mayor resolución.
+2. Confirmar la institución del Técnico Superior.
 3. Recibir el contenido y las reflexiones de las tres actividades.
 4. Crear y activar el repositorio `villarrealfx.github.io`.
 5. Publicar y verificar la URL.
