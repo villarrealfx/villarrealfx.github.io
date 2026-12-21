@@ -17,4 +17,10 @@ evidence: []
 
 ## Desarrollo
 
-Esta ficha está en preparación. El contenido definitivo de la actividad se publicará cuando el autor lo valide.
+### Ensayo crítico
+
+Esta ficha está en preparación. El contenido definitivo del ensayo se publicará
+cuando el autor lo valide.
+
+> La estructura de esta ficha sigue el laboratorio: presentación del tema,
+> desarrollo crítico y reflexión individual.

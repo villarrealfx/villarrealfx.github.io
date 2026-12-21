@@ -17,4 +17,21 @@ evidence: []
 
 ## Desarrollo
 
-Esta ficha está en preparación. El contenido definitivo de la actividad se publicará cuando el autor lo valide.
+### Equipos evaluados
+
+| Equipo | Marca y modelo de CPU | Generación | Zócalo (Socket) | Características técnicas |
+| --- | --- | --- | --- | --- |
+| Equipo 1 | Pendiente | Pendiente | Pendiente | Pendiente |
+| Equipo 2 | Pendiente | Pendiente | Pendiente | Pendiente |
+| Equipo 3 | Pendiente | Pendiente | Pendiente | Pendiente |
+
+### Recomendaciones de uso y cuidado
+
+| Mantenimiento preventivo | Limpieza de disipadores | Renovación de pasta térmica | Ventilación adecuada | Protección eléctrica |
+| --- | --- | --- | --- | --- |
+| Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
+
+### Galería de evidencias
+
+Esta sección mostrará las fotografías de los equipos evaluados cuando el autor
+las incorpore. El contenido definitivo reemplazará estos marcadores.
