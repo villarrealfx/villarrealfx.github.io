@@ -92,11 +92,11 @@ profesional proporcionada por el autor, adaptada a 4:5; se conserva
 
 ## Pendientes de contenido
 
-- [ ] Validar el nombre completo y los datos institucionales.
-- [ ] Validar la formación y los cursos con sus fechas.
+- [x] Validar el nombre, el rol y la formación actual.
+- [ ] Confirmar las fechas de los cursos y certificados.
 - [ ] Reemplazar las tres fichas provisionales por el contenido definitivo.
-- [ ] Confirmar que las tres actividades corresponden al laboratorio en curso.
-- [ ] Confirmar la institución del Técnico Superior.
+- [x] Confirmar que las tres actividades corresponden al laboratorio en curso.
+- [ ] Recibir el material de las tres actividades.
 
 ## Manual de identidad
 

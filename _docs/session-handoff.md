@@ -22,16 +22,16 @@ social, el favicon y el flujo de despliegue a GitHub Pages.
 - D-009: el repositorio será `villarrealfx.github.io`.
 - D-010: se incorpora la formación técnica anterior y una fotografía
   profesional nueva, adaptada a 4:5 con grano editorial sutil.
+- D-011: la formación técnica anterior se cursó en el IUTET, estado Trujillo.
 
 ## Pendientes
 
 1. Validar nombre completo, formación y datos institucionales.
-2. Confirmar la institución del Técnico Superior.
-3. Recibir el contenido y las reflexiones de las tres actividades.
-4. Crear y activar el repositorio `villarrealfx.github.io`.
-5. Publicar y verificar la URL.
-6. Completar el contenido de cada ficha y cambiar `draft` a `false`.
-7. Revisar accesibilidad y rendimiento finales.
+2. Recibir el contenido y las reflexiones de las tres actividades.
+3. Crear y activar el repositorio `villarrealfx.github.io`.
+4. Publicar y verificar la URL.
+5. Completar el contenido de cada ficha y cambiar `draft` a `false`.
+6. Revisar accesibilidad y rendimiento finales.
 
 ## Comandos
 

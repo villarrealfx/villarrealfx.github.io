@@ -61,7 +61,7 @@ export const site = {
     },
     {
       title: "Técnico Superior en Mantenimiento, Mención Equipos Eléctricos",
-      institution: "Institución por confirmar",
+      institution: "Instituto Universitario de Tecnología del Estado Trujillo (IUTET) · Trujillo, Venezuela",
       status: "Finalizada",
       description:
         "Formación técnica finalizada hace aproximadamente 35 años; una base de mantenimiento y equipos eléctricos.",
