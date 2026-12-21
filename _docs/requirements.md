@@ -8,7 +8,7 @@
 | RF-004 | RF | Pie de página en todas las páginas | Must | Copyright, navegación y enlaces sociales presentes en todas las vistas | Encargo |
 | RF-005 | RF | Portada con imagen alusiva e identificación institucional | Must | La portada muestra ilustración de arquitectura del computador, institución, UC y período | Rúbrica |
 | RF-006 | RF | Fotografía profesional del autor | Must | La página Autor muestra una fotografía real, no un avatar ni un monograma | Rúbrica |
-| RF-007 | RF | Fecha de creación o publicación por actividad | Must | Cada ficha muestra su fecha de creación y, si existe, la de actualización | Rúbrica |
+| RF-007 | RF | Fecha de publicación por actividad | Must | Cada ficha muestra su fecha de publicación y, si existe, la de actualización | Rúbrica |
 | RF-008 | RF | Reflexión de aprendizaje individual por actividad | Must | Cada ficha contiene un bloque de reflexión con qué aprendí, qué reto superé y aporte a la formación | Rúbrica |
 | RF-009 | RF | Entrega mediante URL pública | Must | El sitio está publicado en GitHub Pages y responde por HTTPS | Rúbrica |
 | RF-010 | RF | Trabajo individual | Must | El portafolio declara autoría individual y no incluye campos de grupo | Rúbrica |

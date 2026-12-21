@@ -23,6 +23,8 @@ social, el favicon y el flujo de despliegue a GitHub Pages.
 - D-010: se incorpora la formación técnica anterior y una fotografía
   profesional nueva, adaptada a 4:5 con grano editorial sutil.
 - D-011: la formación técnica anterior se cursó en el IUTET, estado Trujillo.
+- D-012: las fechas de las tres actividades serán la fecha de publicación en el
+  sitio; se fijarán en el push final.
 
 ## Pendientes
 

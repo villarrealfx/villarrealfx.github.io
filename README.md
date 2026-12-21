@@ -19,7 +19,8 @@ construidas. Las tres fichas de actividad están en `src/content/actividades/`
 como borradores: la portada y la página «Autor» se ven completas, y el índice
 de trabajos mostrará las fichas en desarrollo mientras se ejecuta `npm run dev`.
 En producción, Astro excluye los borradores hasta que se cambie `draft: true`
-por `draft: false`.
+por `draft: false`. Las fechas de las tres actividades serán la fecha de
+publicación en el sitio y se fijarán en el envío final.
 
 ## Desarrollo local
 
