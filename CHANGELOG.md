@@ -3,6 +3,16 @@
 Este archivo resume los cambios relevantes del Portafolio Digital. El historial
 detallado, con fechas y autores, está en los commits de Git y en GitHub.
 
+## [No publicado] — 2026-12-22
+
+### Añadido
+
+- Actividad 1 integrada: ensayo «El ingeniero en informática del futuro: de
+  ejecutor de código a arquitecto de criterio», reflexión final e infografía de
+  apoyo.
+- La infografía se incorporó como evidencia descargable y figura de apoyo a la
+  reflexión.
+
 ## [No publicado] — 2026-12-21
 
 ### Añadido

@@ -4,12 +4,12 @@
 |---|---|---|---|---|
 | RF-001 | Inicio: portada, enlaces y presentación | Construir portada y navegación | Revisión visual y enlaces | ✅ Hecho |
 | RF-002 | Autor: perfil, formación, cursos, proyectos y contacto | Construir página Autor | Revisión de contenido y enlaces | ✅ Hecho |
-| RF-003 | Trabajos: índice y tres fichas | Implementar colección de actividades | Las tres rutas responden | 🔨 Con contenido provisional |
+| RF-003 | Trabajos: índice y tres fichas | Implementar colección de actividades | Las tres rutas responden | 🔨 Actividad 1 integrada; 2 y 3 provisionales |
 | RF-004 | Footer global en BaseLayout | Componente de pie | Revisar todas las rutas | ✅ Hecho |
 | RF-005 | Portada con illustration de CPU/buses | Crear CoverArt | Revisión visual | ✅ Hecho |
 | RF-006 | Autor con fotografía profesional | Integrar retrato | Revisión visual | ✅ Hecho |
 | RF-007 | Campo de fecha de publicación en ficha | Conectar fechas | Verificar fecha visible | 🔨 Pendiente de publicación |
-| RF-008 | Componente Reflection | Implementar bloque de reflexión | Verificar tres ejes | 🔨 Pendiente de reflexiones |
+| RF-008 | Componente Reflection | Implementar bloque de reflexión | Verificar tres ejes | 🔨 Actividad 1 con reflexión; 2 y 3 pendientes |
 | RF-009 | Deploy a GitHub Pages | Crear repositorio y publicar | URL responde | 🔴 Pendiente de repositorio |
 | RF-010 | Declaración de autoría individual | Texto en ficha | Revisión | ✅ Hecho |
 | RNF-001 | CSS, BaseLayout y componentes | Revisión de accesibilidad | Teclado, contraste, Lighthouse | 🔨 En revisión |
