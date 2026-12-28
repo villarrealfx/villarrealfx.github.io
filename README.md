@@ -208,6 +208,14 @@ profesional proporcionada por el autor, adaptada a 4:5; se conserva
 - [ ] Reemplazar el marcador de la fotografía de la laptop cuando se reciba la
   foto real.
 
+## Imágenes de terceros
+
+Las imágenes de la Actividad 3 provienen de Wikimedia Commons (licencias CC BY,
+CC BY-SA, CC0 y MIT) o son capturas de los sitios oficiales del software. Cada
+ficha muestra el crédito y el enlace a la fuente, y la actividad 3 incluye un
+bloque de créditos con el detalle por imagen. Si se reemplaza una imagen,
+mantén actualizado su crédito o elimínalo cuando ya no se use.
+
 ## Manual de identidad
 
 El sistema visual se documenta en [`_docs/identity-manual.md`](_docs/identity-manual.md).

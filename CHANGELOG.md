@@ -15,6 +15,9 @@ detallado, con fechas y autores, está en los commits de Git y en GitHub.
   reemplazará cuando esté disponible.
 - Actividad 3 integrada: catálogo de diez herramientas de hardware y seis de
   software, con función, uso, normas de seguridad y enlaces de referencia.
+- Actividad 3: miniaturas en la columna «Imagen / Recurso» para las dieciséis
+  herramientas, con enlace a la fuente original y bloque de créditos y
+  licencias.
 - Reflexión individual de la Actividad 3 integrada.
 - Reflexión de la Actividad 2 con los tres ejes.
 
