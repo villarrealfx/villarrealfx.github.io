@@ -10,7 +10,9 @@ detallado, con fechas y autores, está en los commits de Git y en GitHub.
 - Actividad 2 integrada: tabla comparativa de tres equipos, seis
   recomendaciones de uso y cuidado, guía de diagnóstico por terminal, dos
   infografías y fotografías de la Sun Blade 150, el PC de escritorio y la
-  laptop de referencia.
+  laptop.
+- La fotografía real de la laptop queda como marcador pendiente; se
+  reemplazará cuando esté disponible.
 - Reflexión de la Actividad 2 con los tres ejes.
 
 ## [No publicado] — 2026-12-22

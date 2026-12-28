@@ -50,9 +50,8 @@ evidence:
   - label: "Fotografía: PC de escritorio Linux (CORPOELEC)"
     description: "PC de escritorio con monitor HP y torre negra; en pantalla se muestra el Portafolio Digital."
     url: "/trabajos/actividad-02/foto-pc-escritorio-linux.jpg"
-  - label: "Fotografía de referencia: laptop Windows"
-    description: "Imagen de catálogo de una laptop Dell; no es una fotografía del equipo físico del laboratorio."
-    url: "/trabajos/actividad-02/foto-laptop-referencia.png"
+  - label: "Fotografía de la laptop Windows (pendiente)"
+    description: "Espacio reservado para la fotografía real de la laptop; se incorporará cuando esté disponible."
 ---
 
 ## Desarrollo
@@ -115,9 +114,12 @@ evidence:
   <figcaption>Figura 5. PC de escritorio Linux (CORPOELEC).</figcaption>
 </figure>
 
-<figure>
-  <a href="/trabajos/actividad-02/foto-laptop-referencia.png" target="_blank" rel="noopener noreferrer">
-    <img src="/trabajos/actividad-02/foto-laptop-referencia.png" alt="Imagen de referencia de una laptop Dell con Windows." loading="lazy" decoding="async" width="500" height="345" />
-  </a>
-  <figcaption>Figura 6. Laptop Windows (imagen de referencia).</figcaption>
+<!-- Reservado para la fotografía real de la laptop. Sustituir este bloque cuando esté disponible. -->
+<figure id="foto-laptop-pendiente">
+  <div class="photo-placeholder__frame" role="img" aria-label="Fotografía de la laptop Windows pendiente de incorporar">
+    <span class="photo-placeholder__label">Fotografía pendiente</span>
+    <span class="photo-placeholder__title">Laptop Windows</span>
+    <span class="photo-placeholder__hint">Equipo Laptop-PC · Intel Core i5-4300U. Se reemplazará por una fotografía real del equipo.</span>
+  </div>
+  <figcaption>Figura 6. Laptop Windows (fotografía pendiente).</figcaption>
 </figure>

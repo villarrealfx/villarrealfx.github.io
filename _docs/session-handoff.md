@@ -35,7 +35,8 @@ social, el favicon y el flujo de despliegue a GitHub Pages.
 4. Publicar y verificar la URL.
 5. Completar el contenido de cada ficha y cambiar `draft` a `false`.
 6. Revisar accesibilidad y rendimiento finales.
-7. Reemplazar la imagen de referencia de la laptop si se consigue una foto real.
+7. Reemplazar el marcador de la fotografía de la laptop cuando se reciba la
+   fotografía real.
 
 ## Comandos
 

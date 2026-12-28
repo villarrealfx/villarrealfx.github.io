@@ -205,8 +205,8 @@ profesional proporcionada por el autor, adaptada a 4:5; se conserva
 - [ ] Reemplazar la ficha provisional de la Actividad 3.
 - [x] Confirmar que las tres actividades corresponden al laboratorio en curso.
 - [ ] Recibir el material de la Actividad 3.
-- [ ] Reemplazar la imagen de referencia de la laptop si se consigue una foto
-  real.
+- [ ] Reemplazar el marcador de la fotografía de la laptop cuando se reciba la
+  foto real.
 
 ## Manual de identidad
 
