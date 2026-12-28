@@ -15,7 +15,7 @@ detallado, con fechas y autores, está en los commits de Git y en GitHub.
   reemplazará cuando esté disponible.
 - Actividad 3 integrada: catálogo de diez herramientas de hardware y seis de
   software, con función, uso, normas de seguridad y enlaces de referencia.
-  Falta la reflexión individual.
+- Reflexión individual de la Actividad 3 integrada.
 - Reflexión de la Actividad 2 con los tres ejes.
 
 ## [No publicado] — 2026-12-22

@@ -7,9 +7,19 @@ tags: ["Herramientas", "Mantenimiento", "Diagnóstico"]
 draft: true
 objective: "Reconocer las herramientas físicas y lógicas que intervienen en el mantenimiento y diagnóstico de un equipo, su función, uso y normas de seguridad."
 reflection:
-  learned: "Pendiente de redacción por el autor."
-  challenge: "Pendiente de redacción por el autor."
-  contribution: "Pendiente de redacción por el autor."
+  learned: >-
+    Aprendí que existe un grupo de herramientas adecuadas para el
+    mantenimiento de software y hardware que, con una planificación adecuada,
+    permiten una intervención segura en los equipos de cómputo.
+  challenge: >-
+    Entender de forma inequívoca el uso de cada una de las herramientas según
+    la actividad a realizar, la seguridad en su uso y las prestaciones que
+    estas nos dan para realizar actividades de mantenimiento de forma segura.
+  contribution: >-
+    El conocimiento del uso y saber identificar el conjunto de herramientas,
+    tanto de hardware como de software, me aportan seguridad para realizar mis
+    funciones de forma segura, planificada y con conocimiento de causa, y me
+    permiten aportar soluciones en lo que al mantenimiento respecta.
 tools: []
 sources: []
 evidence: []
