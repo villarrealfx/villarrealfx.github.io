@@ -16,11 +16,10 @@ GitHub Pages.
 
 La estructura, la portada, el sistema visual y la página del autor están
 construidas. Las fichas de actividad están en `src/content/actividades/` como
-borradores: la Actividad 1 ya tiene ensayo, reflexión e infografía; las
-Actividades 2 y 3 siguen en preparación. En producción, Astro excluye los
-borradores hasta que se cambie `draft: true` por `draft: false`. Las fechas de
-las actividades serán la fecha de publicación en el sitio y se fijarán en el
-envío final.
+borradores: las Actividades 1 y 2 ya están integradas; la Actividad 3 sigue en
+preparación. En producción, Astro excluye los borradores hasta que se cambie
+`draft: true` por `draft: false`. Las fechas de las actividades serán la fecha
+de publicación en el sitio y se fijarán en el envío final.
 
 ## Desarrollo local
 
@@ -201,9 +200,13 @@ profesional proporcionada por el autor, adaptada a 4:5; se conserva
 - [x] Validar el nombre, el rol y la formación actual.
 - [ ] Confirmar las fechas de los cursos y certificados.
 - [x] Integrar la Actividad 1: ensayo, reflexión e infografía.
-- [ ] Reemplazar las fichas provisionales de las Actividades 2 y 3.
+- [x] Integrar la Actividad 2: tablas, recomendaciones, infografías y
+  fotografías.
+- [ ] Reemplazar la ficha provisional de la Actividad 3.
 - [x] Confirmar que las tres actividades corresponden al laboratorio en curso.
-- [ ] Recibir el material de las Actividades 2 y 3.
+- [ ] Recibir el material de la Actividad 3.
+- [ ] Reemplazar la imagen de referencia de la laptop si se consigue una foto
+  real.
 
 ## Manual de identidad
 

@@ -1518,6 +1518,22 @@ strong {
   border-radius: var(--radius-md);
 }
 
+.prose figure {
+  margin: 1.8rem 0;
+}
+
+.prose figure img {
+  margin: 0;
+}
+
+.prose figcaption {
+  margin-top: 0.55rem;
+  color: var(--color-mist);
+  font-size: 0.82rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
 .prose hr {
   margin-block: 2.2rem;
   border: 0;

@@ -4,7 +4,7 @@ export const site = {
   description:
     "Portafolio académico de Carlos Villarreal para la unidad curricular Arquitectura del Computador de la UNETI: actividades de laboratorio, su evidencia y una reflexión individual por actividad.",
   claim: "Evidencia de cómo aprendo",
-  lastUpdated: "2026-12-22",
+  lastUpdated: "2026-12-28",
   author: {
     name: "Carlos Villarreal",
     role: "Científico de Datos",

@@ -29,12 +29,13 @@ social, el favicon y el flujo de despliegue a GitHub Pages.
 ## Pendientes
 
 1. Validar nombre completo, formación y datos institucionales.
-2. Recibir el contenido y las reflexiones de las Actividades 2 y 3; la
-   Actividad 1 ya está integrada.
+2. Recibir el contenido y las reflexiones de la Actividad 3; las Actividades 1
+   y 2 ya están integradas.
 3. Crear y activar el repositorio `villarrealfx.github.io`.
 4. Publicar y verificar la URL.
 5. Completar el contenido de cada ficha y cambiar `draft` a `false`.
 6. Revisar accesibilidad y rendimiento finales.
+7. Reemplazar la imagen de referencia de la laptop si se consigue una foto real.
 
 ## Comandos
 

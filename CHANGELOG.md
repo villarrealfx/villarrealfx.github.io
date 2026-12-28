@@ -3,6 +3,16 @@
 Este archivo resume los cambios relevantes del Portafolio Digital. El historial
 detallado, con fechas y autores, está en los commits de Git y en GitHub.
 
+## [No publicado] — 2026-12-28
+
+### Añadido
+
+- Actividad 2 integrada: tabla comparativa de tres equipos, seis
+  recomendaciones de uso y cuidado, guía de diagnóstico por terminal, dos
+  infografías y fotografías de la Sun Blade 150, el PC de escritorio y la
+  laptop de referencia.
+- Reflexión de la Actividad 2 con los tres ejes.
+
 ## [No publicado] — 2026-12-22
 
 ### Añadido
