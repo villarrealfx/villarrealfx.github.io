@@ -12,6 +12,12 @@ detallado, con fechas y autores, está en los commits de Git y en GitHub.
   del 29 de diciembre de 2026.
 - Se retiran los borradores: las tres fichas quedan visibles en producción.
 
+### Documento de entrega
+
+- Resumen en PDF de la versión 1.0.0 con portada APA 7, síntesis del
+  portafolio, tecnologías utilizadas, resumen de las tres actividades y
+  referencias. Fuente y script de render en `entrega/`.
+
 ## [No publicado] — 2026-12-29
 
 ### Añadido

@@ -51,6 +51,7 @@ src/
   styles/global.css    sistema visual «Archivo vivo»
   utils/               fechas y consulta de actividades
 CHANGELOG.md           resumen legible de cambios
+entrega/               documento de entrega en PDF y su fuente HTML
 _docs/                 plan, requisitos, trazabilidad y manual de identidad
 ```
 
@@ -205,6 +206,16 @@ profesional proporcionada por el autor, adaptada a 4:5; se conserva
 - [x] Integrar la reflexión individual de la Actividad 3.
 - [x] Incorporar la fotografía real de la laptop (Actividad 2).
 - [x] Publicar el sitio el 29 de diciembre de 2026.
+
+## Documento de entrega
+
+El resumen de la versión 1.0.0 para el formulario de la asignatura está en
+[`entrega/Resumen_Portafolio_Digital_Arquitectura_del_Computador.pdf`](entrega/Resumen_Portafolio_Digital_Arquitectura_del_Computador.pdf).
+Es un documento en formato APA 7.ª edición (portada, texto a doble espacio y
+referencias) con la síntesis del portafolio, las tecnologías utilizadas y el
+resumen de las tres actividades. Su fuente editable es
+`entrega/resumen-portafolio.html` y se regenera con
+`node entrega/render-pdf.mjs` (requiere Playwright con Chromium).
 
 ## Imágenes de terceros
 

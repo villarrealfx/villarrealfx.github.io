@@ -38,12 +38,16 @@ social, el favicon y el flujo de despliegue a GitHub Pages.
 
 - La versión 1.0.0 está publicada en <https://villarrealfx.github.io/> desde el
   29 de diciembre de 2026. El flujo «Deploy to GitHub Pages» terminó en verde.
+- Documento de entrega:
+  `entrega/Resumen_Portafolio_Digital_Arquitectura_del_Computador.pdf`
+  (resumen en APA 7 de la versión 1.0.0).
 
 ## Comandos
 
 - `npm run dev`: previsualización local.
 - `npm run build`: compilación.
 - `npm run assets`: regenerar favicon e imagen social.
+- `node entrega/render-pdf.mjs`: regenerar el PDF de entrega.
 
 ## Nota sobre contenido
 
