@@ -30,10 +30,14 @@ social, el favicon y el flujo de despliegue a GitHub Pages.
 
 ## Pendientes
 
-1. Verificar el despliegue en Actions y la URL pública tras la primera
-   publicación.
-2. Revisar accesibilidad y rendimiento sobre la URL publicada.
-3. Confirmar fechas de cursos y certificados (opcional).
+1. Confirmar fechas de cursos y certificados (opcional).
+2. Ejecutar Lighthouse sobre la URL publicada y ajustar si hace falta.
+3. Cada cambio futuro se publica con un push a `main`; Actions despliega solo.
+
+## Publicación
+
+- La versión 1.0.0 está publicada en <https://villarrealfx.github.io/> desde el
+  29 de diciembre de 2026. El flujo «Deploy to GitHub Pages» terminó en verde.
 
 ## Comandos
 
