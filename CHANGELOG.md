@@ -10,6 +10,11 @@ detallado, con fechas y autores, está en los commits de Git y en GitHub.
 - Fotografía real de la laptop de la Actividad 2 (equipo Dell); sustituye el
   marcador «Fotografía pendiente» y se incorpora a las evidencias.
 
+### Corregido
+
+- Desborde horizontal en móvil de las fichas con tablas anchas: la columna de
+  contenido ahora se ajusta y la tabla se desplaza dentro de su contenedor.
+
 ## [No publicado] — 2026-12-28
 
 ### Añadido

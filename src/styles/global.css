@@ -1417,6 +1417,7 @@ strong {
 
 .work-main {
   max-width: 790px;
+  min-width: 0;
 }
 
 .work-section {
@@ -2060,7 +2061,7 @@ strong {
   }
 
   .work-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .work-aside {
