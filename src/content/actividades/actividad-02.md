@@ -1,10 +1,11 @@
 ---
 title: "Identificación de la CPU"
 order: 2
+date: 2026-12-29
 summary: "Estudio comparativo de tres equipos para identificar sus procesadores, generaciones, zócalos y características técnicas."
 type: "Estudio comparativo"
 tags: ["CPU", "Hardware", "Comparativa"]
-draft: true
+draft: false
 objective: "Identificar las características técnicas de los procesadores de tres equipos y relacionarlas con sus posibilidades de uso, compatibilidad y mantenimiento."
 reflection:
   learned: >-

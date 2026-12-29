@@ -1,10 +1,11 @@
 ---
 title: "Herramientas en Arquitectura del Computador"
 order: 3
+date: 2026-12-29
 summary: "Catálogo de herramientas de hardware y software para el mantenimiento, diagnóstico y reparación de equipos informáticos."
 type: "Herramientas de hardware y software"
 tags: ["Herramientas", "Mantenimiento", "Diagnóstico"]
-draft: true
+draft: false
 objective: "Reconocer las herramientas físicas y lógicas que intervienen en el mantenimiento y diagnóstico de un equipo, su función, uso y normas de seguridad."
 reflection:
   learned: >-

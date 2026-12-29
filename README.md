@@ -15,11 +15,9 @@ GitHub Pages.
 ## Estado
 
 La estructura, la portada, el sistema visual y la página del autor están
-construidas. Las Actividades 1, 2 y 3 están completas: contenido, evidencias y
-reflexión. Siguen como borradores en `src/content/actividades/`; en producción
-Astro las excluye hasta que se cambie `draft: true` por `draft: false`. Las
-fechas de las actividades serán la fecha de publicación en el sitio y se
-fijarán en el envío final.
+construidas. Las Actividades 1, 2 y 3 están publicadas con fecha del 29 de
+diciembre de 2026: contenido, evidencias y reflexión. El sitio se despliega en
+GitHub Pages con el flujo `.github/workflows/deploy.yml`.
 
 ## Desarrollo local
 
@@ -206,6 +204,7 @@ profesional proporcionada por el autor, adaptada a 4:5; se conserva
 - [x] Confirmar que las tres actividades corresponden al laboratorio en curso.
 - [x] Integrar la reflexión individual de la Actividad 3.
 - [x] Incorporar la fotografía real de la laptop (Actividad 2).
+- [x] Publicar el sitio el 29 de diciembre de 2026.
 
 ## Imágenes de terceros
 

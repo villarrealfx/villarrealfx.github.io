@@ -25,16 +25,15 @@ social, el favicon y el flujo de despliegue a GitHub Pages.
 - D-011: la formación técnica anterior se cursó en el IUTET, estado Trujillo.
 - D-012: las fechas de las tres actividades serán la fecha de publicación en el
   sitio; se fijarán en el push final.
+- D-013: primera publicación el 29 de diciembre de 2026; las fichas pasan a
+  `draft: false` con esa fecha de publicación.
 
 ## Pendientes
 
-1. Validar nombre completo, formación y datos institucionales.
-2. Las tres actividades están completas (contenido, evidencias y reflexión);
-   queda la publicación final, la revisión y fijar las fechas.
-3. Crear y activar el repositorio `villarrealfx.github.io`.
-4. Publicar y verificar la URL.
-5. Cambiar `draft` a `false` y fijar la fecha de publicación de cada ficha.
-6. Revisar accesibilidad y rendimiento finales.
+1. Verificar el despliegue en Actions y la URL pública tras la primera
+   publicación.
+2. Revisar accesibilidad y rendimiento sobre la URL publicada.
+3. Confirmar fechas de cursos y certificados (opcional).
 
 ## Comandos
 
@@ -44,6 +43,6 @@ social, el favicon y el flujo de despliegue a GitHub Pages.
 
 ## Nota sobre contenido
 
-Las tres fichas están como borradores. En producción se excluyen hasta que se
-cambie `draft: true` por `draft: false`. Las reflexiones y el desarrollo deben
-ser redactados por el autor; no se fabrican experiencias.
+Las tres fichas están publicadas con fecha del 29 de diciembre de 2026 y son
+visibles en producción. Las reflexiones y el desarrollo son del autor; no se
+fabrican experiencias.

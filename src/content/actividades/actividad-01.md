@@ -1,10 +1,11 @@
 ---
 title: "Futuro de la Ingeniería en Informática"
 order: 1
+date: 2026-12-29
 summary: "Ensayo crítico sobre la identidad de la ingeniería en informática frente a la inteligencia artificial, la computación cuántica y los sistemas complejos."
 type: "Ensayo crítico"
 tags: ["Inteligencia artificial", "Computación cuántica", "Ensayo"]
-draft: true
+draft: false
 objective: "Reflexionar sobre el futuro de la ingeniería en informática ante la inteligencia artificial, la computación cuántica y los sistemas complejos, y sobre el nuevo rol del ingeniero como arquitecto de criterio."
 reflection:
   learned: >-

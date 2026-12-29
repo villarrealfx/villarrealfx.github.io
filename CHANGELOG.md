@@ -3,6 +3,15 @@
 Este archivo resume los cambios relevantes del Portafolio Digital. El historial
 detallado, con fechas y autores, está en los commits de Git y en GitHub.
 
+## [1.0.0] — 2026-12-29
+
+### Publicado
+
+- Primera versión pública en <https://villarrealfx.github.io/> con las tres
+  actividades completas, sus evidencias y reflexiones, y fecha de publicación
+  del 29 de diciembre de 2026.
+- Se retiran los borradores: las tres fichas quedan visibles en producción.
+
 ## [No publicado] — 2026-12-29
 
 ### Añadido
