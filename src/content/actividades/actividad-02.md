@@ -50,8 +50,9 @@ evidence:
   - label: "Fotografía: PC de escritorio Linux (CORPOELEC)"
     description: "PC de escritorio con monitor HP y torre negra; en pantalla se muestra el Portafolio Digital."
     url: "/trabajos/actividad-02/foto-pc-escritorio-linux.jpg"
-  - label: "Fotografía de la laptop Windows (pendiente)"
-    description: "Espacio reservado para la fotografía real de la laptop; se incorporará cuando esté disponible."
+  - label: "Fotografía: laptop Windows (Dell)"
+    description: "Laptop Dell sobre el escritorio, con teclado en español y ratón; es el equipo identificado en la tabla como Laptop-PC."
+    url: "/trabajos/actividad-02/foto-laptop-windows.jpg"
 ---
 
 ## Desarrollo
@@ -114,12 +115,9 @@ evidence:
   <figcaption>Figura 5. PC de escritorio Linux (CORPOELEC).</figcaption>
 </figure>
 
-<!-- Reservado para la fotografía real de la laptop. Sustituir este bloque cuando esté disponible. -->
-<figure id="foto-laptop-pendiente">
-  <div class="photo-placeholder__frame" role="img" aria-label="Fotografía de la laptop Windows pendiente de incorporar">
-    <span class="photo-placeholder__label">Fotografía pendiente</span>
-    <span class="photo-placeholder__title">Laptop Windows</span>
-    <span class="photo-placeholder__hint">Equipo Laptop-PC · Intel Core i5-4300U. Se reemplazará por una fotografía real del equipo.</span>
-  </div>
-  <figcaption>Figura 6. Laptop Windows (fotografía pendiente).</figcaption>
+<figure id="foto-laptop">
+  <a href="/trabajos/actividad-02/foto-laptop-windows.jpg" target="_blank" rel="noopener noreferrer">
+    <img src="/trabajos/actividad-02/foto-laptop-windows.jpg" alt="Laptop Dell negra sobre un escritorio de madera, con teclado en español y ratón a un lado." loading="lazy" decoding="async" width="1600" height="1205" />
+  </a>
+  <figcaption>Figura 6. Laptop Windows (Laptop-PC, Dell).</figcaption>
 </figure>

@@ -15,11 +15,11 @@ GitHub Pages.
 ## Estado
 
 La estructura, la portada, el sistema visual y la página del autor están
-construidas. Las fichas de actividad están en `src/content/actividades/` como
-borradores: las Actividades 1, 2 y 3 ya tienen contenido y reflexión. En
-producción, Astro excluye los borradores hasta que se cambie `draft: true` por
-`draft: false`. Las fechas de las actividades serán la fecha de publicación en
-el sitio y se fijarán en el envío final.
+construidas. Las Actividades 1, 2 y 3 están completas: contenido, evidencias y
+reflexión. Siguen como borradores en `src/content/actividades/`; en producción
+Astro las excluye hasta que se cambie `draft: true` por `draft: false`. Las
+fechas de las actividades serán la fecha de publicación en el sitio y se
+fijarán en el envío final.
 
 ## Desarrollo local
 
@@ -205,8 +205,7 @@ profesional proporcionada por el autor, adaptada a 4:5; se conserva
 - [x] Integrar la Actividad 3: catálogo de herramientas de hardware y software.
 - [x] Confirmar que las tres actividades corresponden al laboratorio en curso.
 - [x] Integrar la reflexión individual de la Actividad 3.
-- [ ] Reemplazar el marcador de la fotografía de la laptop cuando se reciba la
-  foto real.
+- [x] Incorporar la fotografía real de la laptop (Actividad 2).
 
 ## Imágenes de terceros
 

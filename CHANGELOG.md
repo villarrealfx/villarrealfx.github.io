@@ -3,6 +3,13 @@
 Este archivo resume los cambios relevantes del Portafolio Digital. El historial
 detallado, con fechas y autores, está en los commits de Git y en GitHub.
 
+## [No publicado] — 2026-12-29
+
+### Añadido
+
+- Fotografía real de la laptop de la Actividad 2 (equipo Dell); sustituye el
+  marcador «Fotografía pendiente» y se incorpora a las evidencias.
+
 ## [No publicado] — 2026-12-28
 
 ### Añadido
